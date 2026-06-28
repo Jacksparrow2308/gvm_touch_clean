@@ -1,0 +1,75 @@
+name: gvm_touch
+description: "Church management and prayer app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  keyboard_dismisser: ^3.0.0
+  flutter_keyboard_visibility: ^6.0.0
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_storage: ^13.3.0
+  firebase_messaging: ^16.2.0
+  flutter_local_notifications: ^21.0.0
+  cached_network_image: ^3.3.1
+  video_player: ^2.9.2
+  chewie: ^1.8.5
+  gif: ^2.0.0
+  media_kit: ^1.1.11
+  media_kit_video: ^1.2.4
+  media_kit_libs_video: ^1.0.5
+  image_picker: ^1.1.2
+  saver_gallery: ^4.1.1 
+  http: ^1.6.0
+  device_info_plus: ^11.4.0
+
+  # Audio
+  path_provider: ^2.1.2
+  permission_handler: ^12.0.3
+  audioplayers: ^6.6.0
+  audio_waveforms: ^2.0.2
+  record: ^6.2.0
+  shared_preferences: ^2.2.2
+  lottie: ^3.1.0
+  rive: ^0.13.20
+  cloud_functions: ^6.2.0
+  flutter_animate: ^4.5.0
+  simple_animations: ^5.0.2
+  flutter_sound: ^9.30.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.jpeg"
+  min_sdk_android: 21
+  adaptive_icon_background: "#E8ECFA"
+  adaptive_icon_foreground: "assets/logo.jpeg"
+  adaptive_icon_foreground_inset: 6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.jpeg
+    - assets/sunflower_header.png
+    - assets/sunflower_bg.png
+    - assets/sunflower_.png
+    - assets/black.png
+    - assets/animations/gvm_butterfly.json
+    - assets/animations/login-teddy.riv
+    - assets/images/logo.png
+    - assets/videos/church_intro.mp4
